@@ -7,7 +7,7 @@ import { BrowserRouter } from "react-router-dom";
 
 createRoot(document.getElementById("root")).render(
   <Context_Provider>
-    <BrowserRouter basename="/Image" >
+    <BrowserRouter basename="/wallpaper" >
       <StrictMode>
         <App />
       </StrictMode>
